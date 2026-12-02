@@ -1,0 +1,11 @@
+{
+  "type": "normal",
+  "fileName": "profile-kalki.svg",
+  "backgroundColor": "#120b06",
+  "foregroundColor": "#EFE6D6",
+  "strongColor": "#E0A84A",
+  "weakColor": "#9C9188",
+  "radarColor": "#F08A24",
+  "growingAnimation": true,
+  "contribColors": ["#2a1d12", "#5e4630", "#b5874e", "#e0a84a", "#f08a24"]
+}
